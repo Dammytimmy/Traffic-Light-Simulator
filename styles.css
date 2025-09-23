@@ -9,6 +9,11 @@ body {
   background-color: darkslategray;
 }
 
+h1, footer{
+    color: aliceblue;
+    text-align: center;
+}
+
 
 .container{
     background-color: black;
